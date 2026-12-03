@@ -104,3 +104,5 @@ because it's literally Bibliome's own engine code answering, search and RAG resu
 ## privacy
 
 everything stays local. no network calls, no telemetry, no data leaving your machine. search and ask both run fully on-device.
+
+one thing worth knowing: onnxruntime, the runtime under the embedding model, ships with its own telemetry switched on by default from version 1.29. this connector switches it off before the runtime loads (it sets `ORT_DISABLE_TELEMETRY=1`).

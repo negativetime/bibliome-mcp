@@ -34,7 +34,7 @@ try:
     from importlib.metadata import version as _pkg_version
     SERVER_VERSION = _pkg_version("bibliome-mcp")
 except Exception:                                   # not installed
-    SERVER_VERSION = "0.3.0"
+    SERVER_VERSION = "0.3.1"
 ENGINE_SUBDIR = "Contents/Resources/pdf_organizer"
 
 
