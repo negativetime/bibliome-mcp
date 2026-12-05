@@ -1,6 +1,6 @@
 # bibliome-mcp
 
-an MCP (Model Context Protocol) server that lets any MCP client (claude code, claude desktop, codex) search and ask questions over your local Bibliome PDF library. it imports Bibliome's own on-device search/RAG engine straight out of your installed Bibliome.app, so whatever you indexed in the Mac app is exactly what this exposes.
+an MCP (Model Context Protocol) server that lets any MCP client (claude code, claude desktop, codex) search and ask questions over your local [Bibliome](https://psychosonicconsulting.com/bibliome) PDF library (a PDF and document librarian for the mac). it imports Bibliome's own on-device search/RAG engine straight out of your installed Bibliome.app, so whatever you indexed in the Mac app is exactly what this exposes.
 
 ## requirements (read this first)
 
@@ -8,7 +8,7 @@ this connector doesn't vendor a search engine and doesn't index anything. it rea
 
 you must already have:
 
-1. Bibliome.app installed on this mac ([Mac App Store](https://apps.apple.com/us/app/bibliome-library/id6786826590?mt=12), bundle id `com.langberg.mypdflibrarian`). it must live in `/Applications/Bibliome.app` (or `~/Applications/Bibliome.app`).
+1. Bibliome.app installed on this mac ([Mac App Store](https://apps.apple.com/us/app/bibliome-library/id6786826590?mt=12), [website](https://psychosonicconsulting.com/bibliome), bundle id `com.langberg.mypdflibrarian`). it must live in `/Applications/Bibliome.app` (or `~/Applications/Bibliome.app`).
 2. at least one library already indexed in Bibliome. the app builds `embeddings.db` itself; this connector only reads from it. if you've never opened Bibliome and indexed PDFs, there's nothing for it to search.
 
 if both are true, `search_library` and `library_status` work with no extra configuration. `ask_library` needs one more thing (see below).
