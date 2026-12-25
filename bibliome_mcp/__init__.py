@@ -8,4 +8,4 @@ import os
 # defaulted: a stray "0" must never turn it on. tests/test_telemetry_off.py.
 os.environ["ORT_DISABLE_TELEMETRY"] = "1"
 
-__version__ = "0.1.0"
+__version__ = "0.3.2"
